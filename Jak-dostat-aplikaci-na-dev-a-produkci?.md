@@ -11,6 +11,7 @@
 Po úspěšném buildu aplikace (délka buildu trvá okolo 25 minutek), se odešle automaticky na [obchod play](https://play.google.com/console/u/1/developers/6498681082440989834/app/4976021116568875619/app-dashboard?timespan=thirtyDays) a [app store](https://appstoreconnect.apple.com/apps/1573646003/appstore/ios/version/deliverable).
 
 Po buildu je dobré si dát kávu, než se začnete pouštět do takových věcí, protože na appstoru se aplikace objeví až za 15 minut.
+
 V app store, bude vytvořený předpřipravený build, který je potřeba dostat na review.
 
 
