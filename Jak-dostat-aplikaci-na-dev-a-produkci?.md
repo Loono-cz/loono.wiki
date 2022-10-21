@@ -26,5 +26,5 @@ V Google play store bude potřeba vytvořit nové vydání a vybrat který aplik
 Až proběhne review v obou obchodech můžeme publikovat aplikaci do storu.
 V Google play obchodě se publikuje přes záložku přehled publikování.
 
-# Doba trvání review v obchodě ?
- V závislosti na tom jestli jde o patch nebo minor změny (verzi) v případě že jde o patch tak do následujícího dne by mělo být review hotové, ale to záleží také na tom kdo se ujme review.
+## Doba trvání review v obchodě ?
+ V závislosti na tom jestli jde o patch nebo minor změny (verzi) v případě že jde o patch tak do následujícího dne by mělo být review hotové, ale to záleží také na tom kdo se review ujme.
