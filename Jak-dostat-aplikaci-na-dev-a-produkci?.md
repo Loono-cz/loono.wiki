@@ -14,7 +14,7 @@ Po úspěšném buildu aplikace (délka buildu trvá okolo 25 minutek), se odeš
 
 Po buildu je dobré si dát kávu, než se začnete pouštět do publikace aplikace na "stóry", protože na obou "stórech" se aplikační balíčky objeví až po 15 - 25 minutách od buildu.
 
-V app store, bude vytvořený předpřipravený build, který je potřeba dostat na review.
+V app store, bude vytvořený předpřipravený build, který je potřeba odkliknout na review.
 
 
 V Google play store bude potřeba vytvořit nové vydání a vybrat který aplikační balíček je potřeba publikovat. 
