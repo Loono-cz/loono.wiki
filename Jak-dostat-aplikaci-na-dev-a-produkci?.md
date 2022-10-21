@@ -3,7 +3,18 @@
 * Aplikace na dev a produkci se buildí pomocí [Codemagic.io](https://codemagic.io/apps).
 * Buildí se tak že se změny v kódu pomocí pull requestu pushnou do Masteru
 * Codemegic je nastavený na buildění aplikace vůči devu
-* V případě že chceme buildit aplikaci na produkci musíme v codemagicu u posledního buildu, který proběhel vůči devu kliknout na tlačítko Start new Build. 
->* zde se zobrazí dialogové okno kde vybereme ze selection inputu s názvem Select Workflow Prod workflow.
+* V případě že chceme buildit aplikaci na produkci musíme v codemagicu u posledního buildu, který proběhel vůči devu kliknout na tlačítko Start new Build
+>* zde se zobrazí dialogové okno kde vybereme ze selection inputu s názvem Select Workflow Prod workflow
 >* popřípadě můžeme vybrat i z jaké větve se má tato aplikace buildit
->* poté stačí kliknout na tlačítko Start new build.
+>* poté stačí kliknout na tlačítko Start new build
+
+Po úspěšném buildu aplikace, se odešle automaticky na [obchod play](https://play.google.com/console/u/1/developers/6498681082440989834/app/4976021116568875619/app-dashboard?timespan=thirtyDays) a [app store](https://appstoreconnect.apple.com/apps/1573646003/appstore/ios/version/deliverable).
+V app store, bude vytvořený předpřipravený build, který je potřeba dostat na review.
+
+V Google play tore bude potřeba vytvořit nové vydání a vybrat který aplikační balíček je potřeba publikovat. 
+* V záložce Produkce klikneme na tlačítko Vytvořit vydání 
+* Pomocí tlačítka přidat z knihovny v sekci Balíčky aplikací vybereme příslušný balíček který chceme publikovat
+* Vyplníme důležité údaje jako např. co je nového ve verzi atd.
+* Klikneme na uložit a poté na kontrola vydání, tím odešleme aplikaci na review.
+
+Až proběhne review v obou obchodech můžeme publikovat aplikaci do storu.
