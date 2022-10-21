@@ -10,7 +10,7 @@
 
 Po úspěšném buildu aplikace (délka buildu trvá okolo 25 minutek), se odešle automaticky na [obchod play](https://play.google.com/console/u/1/developers/6498681082440989834/app/4976021116568875619/app-dashboard?timespan=thirtyDays) a [app store](https://appstoreconnect.apple.com/apps/1573646003/appstore/ios/version/deliverable).
 
-Po buildu je dobré si dát kávu, než se začnete pouštět do takových věcí, protože na appstoru se aplikace objeví až za 15 minut.
+Po buildu je dobré si dát kávu, než se začnete pouštět publikací aplikace na "stóry", protože na obou "stórech" se aplikační balíčky objeví až po 15 - 25 minutách od buildu.
 
 V app store, bude vytvořený předpřipravený build, který je potřeba dostat na review.
 
@@ -23,3 +23,6 @@ V Google play store bude potřeba vytvořit nové vydání a vybrat který aplik
 
 Až proběhne review v obou obchodech můžeme publikovat aplikaci do storu.
 V Google play obchodě se publikuje přes záložku přehled publikování.
+
+# Doba trvání review v obchodě ?
+ V závislosti na tom jestli jde o patch nebo minor změny (verzi) v případě že jde o patch tak do následujícího dne by mělo být review hotové, ale to záleží také na tom kdo se ujme review.
