@@ -1,5 +1,7 @@
 # Jak dostat aplikaci na dev a produkci?
 
+Doba trvání okolo 60 - 90 minut.
+
 * Aplikace na dev a produkci se buildí pomocí [Codemagic.io](https://codemagic.io/apps).
 * Buildí se tak že se změny v kódu pomocí pull requestu pushnou do větve Master
 * Codemegic je nastavený na buildění dev aplikace
