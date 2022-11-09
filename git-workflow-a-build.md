@@ -15,10 +15,10 @@ V této workflow pracujeme s větvemi **master**, **develop**, **fix/**, **hotfi
 - upravujeme pouze větví **develop**
 
 ## develop
-- vývojový větev verze kódu
+- vývojová větev verze kódu
 - při změně *codemagic* automaticky buildí ***dev*** verzi aplikace pro testování
 - upravovat větev je možné pouze přes *pull request*
-- po změně vetve se informují testeři o změnách
+- po změně větve se informují testeři o změnách (zapsat u tasků na boardech atribut **version**)
 
 ## fix/
 - větev pro verzování oprav chyb
@@ -30,7 +30,7 @@ V této workflow pracujeme s větvemi **master**, **develop**, **fix/**, **hotfi
 ## hotfix/
 - větev pro okamžité opravení chyb na produkci - ve větvi **master**
 - pro větev platí stejná pravidla jako pro **fix/**
-- vetev zamergovaná do větve **develop** se navíc cherry pickuje do větve **master**
+- větev zamergovaná do větve **develop** se navíc cherry pickuje do větve **master**
 
 ## feature/
 - větev pro verzování nových funkcionalit v kódu
