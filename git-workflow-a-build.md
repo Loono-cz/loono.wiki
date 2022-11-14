@@ -1,3 +1,5 @@
+
+
 # git workflow + build
 
 Dokument popisuje git workflow pro repozitář *[loono](https://github.com/Loono-cz/loono)*. V dokumentu je zmiňován *[codemagic](https://docs.codemagic.io)*, *[projektový board](https://github.com/Loono-cz/loono-tasks/projects?query=is:open)*, *[App Store Connect](https://developer.apple.com/app-store-connect/)*, *[Google Play Console](https://developer.android.com/distribute/console)*
@@ -16,7 +18,7 @@ V této workflow pracujeme s větvemi **master**, **develop**, **fix/**, **hotfi
 
 ## develop
 - vývojová větev verze kódu
-- při změně *codemagic* automaticky buildí ***dev*** verzi aplikace pro testování
+- po vytvoření **tag**u *codemagic* automaticky buildí ***dev*** verzi aplikace pro testování
 - upravovat větev je možné pouze přes *pull request*
 - po změně větve se informují testeři o změnách (zapsat u tasků na boardech atribut **version**)
 
@@ -54,7 +56,7 @@ Možné příklady workflow
 - větev s vyřešenou chybou mergujeme do větve **develop** přes *pull request*
 
 ## vydání verza app pro test
-- při změně větve **develop** *codemagic* automaticky vytváří nový build dev aplikace
+- po vytvorření **tag**u ve větvi **develop** *codemagic* automaticky vytváří nový build dev aplikace
 - ***dev*** aplikace je distribuována na ***Test Flight*** a testování v ***Google Play*** (nyní nefunguje, aplikace pro Android se šíří testerům z QR kódu vytvořeným v *codemagic*)
 
 ## vydání verze app pro prod
